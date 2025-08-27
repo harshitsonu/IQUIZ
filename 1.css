@@ -1,0 +1,192 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0%;
+    background-color:white;
+}
+
+.container {
+    color: white;
+    background: radial-gradient(circle at -8.9% 51.2%, rgb(255,124,0) 0%, rgb(255,124,0) 15.9%, rgb(255,163,77) 15.9%, rgb(255,163,77) 24.4%, rgb(19,30,37) 24.5%, rgb(19,30,37) 66%);
+    font-family: 'Times New Roman', serif;
+    font-weight: bolder;
+    font-size:25px;
+  text-align: center;
+}
+
+hr {
+  width: 100%;
+  margin-top: 0%;
+  height:2px;
+  background-color: #7b8287; /* Change the color to your preferred color */
+ }
+
+
+button {
+  width:30%;
+  height: 400px;
+  margin-top: 60px;
+  font-size:large;
+  color: #160f0f;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 2px solid rgb(249, 227, 198);
+align-items: center;
+margin-bottom: 40px;
+    cursor: pointer;
+    display: inline-block;
+    transition: all ease;
+}
+button:active{
+  scale: 0.9;
+}
+.custom {
+  width:30%;
+  height: 250px;
+  margin-top: 60px;
+  background: linear-gradient(to bottom,rgb(156, 156, 244) 0%,rgb(87, 87, 240) 64%,white 64% ,white 100%);
+  font-size:large;
+  color: #160f0f;
+  font-family: 'Times New Roman', serif;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 2px solid rgb(192, 184, 175);
+margin-bottom: 40px;
+}
+.a {
+  text-align: center;
+}
+.b {
+  margin-top:10px;
+  text-align: center;
+}
+
+.custom1{
+  width: 30%;
+  height: 250px;
+  margin-top: 60px;
+  font-size:large;
+  background: linear-gradient(to bottom, #f6d982 0%,rgb(228, 116, 12) 64%,white 64%,white 100%);
+  font-family: 'Times New Roman', serif;
+  color: #0f0a0a;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 2px solid rgb(192, 184, 175);
+align-items: center;
+margin-bottom: 40px;
+}
+
+.custom2 {
+  width: 30%;
+  height: 250px;
+  margin-top: 60px;
+  font-family: 'Times New Roman', serif;
+  background: linear-gradient(to bottom,#a49629 0%, #323b08 64%,white 64%,white 100%);
+  color: #0f0a0a;
+  font-size:large;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 2px solid rgb(192, 184, 175); 
+align-items: center;
+margin-bottom: 40px;
+
+}
+
+.custom3 {
+width:30%;
+height: 250px;
+  font-size:large;
+  font-family: 'Times New Roman', serif;
+  color: #fff;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 2px solid rgb(192, 184, 175);
+  background: linear-gradient(to bottom,#d4f16d 0%,rgb(95, 196, 1)64%,white 64%,white 100%);
+  color: #0f0a0a;
+align-items: center;
+margin-bottom: 40px;
+
+}
+.custom4 {
+width:30%;
+height: 250px;
+  font-size:large;
+  font-family: 'Times New Roman', serif;
+  color: #fff;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 2px solid rgb(192, 184, 175);
+  background: linear-gradient(to bottom, rgb(202, 141, 236) 0%,rgb(67, 4, 72)64%,white 64%,white 100%);
+  color: #0f0a0a;
+align-items: center;
+margin-bottom: 40px;
+ 
+}
+.custom5 {
+width:30%;
+height: 250px;
+  font-size:large;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 3px solid rgb(192, 184, 175);
+  background: linear-gradient(to bottom, rgb(242, 118, 151) 0%,rgb(124, 10, 48)64%,white 64%,white 100%);
+  color: #0f0a0a;
+  align-items: center;
+  margin-bottom: 40px;
+}
+.custom6 {
+  width:30%;
+  height: 250px;
+  font-size:large;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 3px solid  rgb(192, 184, 175);
+  background: linear-gradient(to bottom,#e8b475 0%,#ee0979 64%,white 64%,white 100%);
+  color: #0f0a0a;
+  align-items: center;
+  margin-bottom: 40px;
+  }
+  .custom7 {
+  width:30%;
+  height: 250px;
+  font-size:large;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 3px solid rgb(192, 184, 175);
+  background: linear-gradient(to bottom, #72ded8 0%,#05635e 64%,white 64%,white 100%);
+  color: #0f0a0a;
+  align-items: center;
+  margin-bottom: 40px;
+    }
+.custom8 {
+  width:30%;
+  height: 250px;
+  font-size:large;
+  font-family: 'Times New Roman', serif;
+  text-align: center;
+  line-height: 100px;
+  border-radius: 30px;
+  border: 3px solid rgb(192, 184, 175);
+  background: linear-gradient(to bottom,#fabaa2 0%,#E44D26 64%,white 64%,white 100%);
+  color: #0f0a0a;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.box {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 60px;
+  margin-right: 60px;
+}
